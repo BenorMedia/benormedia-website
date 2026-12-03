@@ -14,7 +14,7 @@ primaryKeyword: cybersecurity website design
 secondaryKeywords: [cybersecurity web design agency, web design for cybersecurity companies, cybersecurity marketing agency, security company website design]
 targetCountry: US
 publishedAt: 2026-10-10
-updatedAt: 2026-10-12
+updatedAt: 2026-12-03
 reviewEvery: 90
 breadcrumb:
   - name: Home
@@ -191,7 +191,7 @@ Security companies ship fast: new detections, new integrations, new research eve
 - **Component library.** Pages assembled from approved sections, so your team can create a new integration or use-case page in hours, not a sprint.
 - **CMS for research, integrations and resources.** Collections with SEO fields and structured data built in.
 - **Training and documentation.** Live sessions, video walkthroughs and a CMS guide at handoff.
-- **Support after launch.** Weekly updates and SLA-backed response times through [ongoing website support](/ongoing-website-support).
+- **Support after launch.** Weekly updates and a priority SLA for mission-critical sites, through [ongoing website support](/ongoing-website-support).
 
 ## Security and B2B SaaS teams on our work page.
 

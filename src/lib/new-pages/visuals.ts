@@ -598,7 +598,7 @@ export const DIAGRAMS: Record<string, DiagramEntry> = {
       cardTag: "Ongoing website support",
       chips: [
         { icon: "calendar", label: "Weekly updates" },
-        { icon: "speed", label: "SLA-backed response times" },
+        { icon: "speed", label: "Priority SLA" },
       ],
     },
   },
