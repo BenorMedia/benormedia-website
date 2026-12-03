@@ -273,7 +273,7 @@ export const DIAGRAMS: Record<string, DiagramEntry> = {
         { icon: "code", label: "Bug fixes" },
       ],
       inner: [
-        { icon: "person", label: "Dedicated pod" },
+        { icon: "person", label: "Project manager" },
         { icon: "api", label: "Slack" },
         { icon: "speed", label: "Priority SLA" },
         { icon: "puzzle", label: "No tickets" },

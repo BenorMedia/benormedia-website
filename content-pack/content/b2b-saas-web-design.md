@@ -14,7 +14,7 @@ primaryKeyword: b2b web design
 secondaryKeywords: [saas web design agency, saas website design agency, b2b website design agency, b2b web design agency, b2b website design, saas web design, website redesign agency, b2b webflow agency]
 targetCountry: US
 publishedAt: 2026-10-07
-updatedAt: 2026-10-10
+updatedAt: 2026-12-03
 reviewEvery: 90
 breadcrumb:
   - name: Home
@@ -47,7 +47,7 @@ faq:
   - q: Should a SaaS company redesign its website or refresh it?
     a: "Refresh when the structure still matches how buyers decide and the message is out of date. Redesign when the structure no longer fits. In both cases, list the URLs that earn traffic first, and give each URL that changes a permanent redirect."
   - q: Can you support the site after launch?
-    a: "Yes. Ongoing website support covers weekly updates, quarterly CRO audits, technical SEO monitoring, and bug fixes and maintenance, with SLA-backed response times from a 48-hour standard response to 6-hour critical bug fixes."
+    a: "Yes. Ongoing website support covers weekly updates, quarterly CRO audits, technical SEO monitoring, and bug fixes and maintenance. A priority SLA is available for mission-critical sites, and under it we respond within minutes to anything you flag as urgent."
 related: [/custom-websites-migrations, b2b-saas-website-pages, fintech-web-design, aeo-agency]
 inbound:
   - from: /custom-websites-migrations
@@ -162,7 +162,7 @@ Your site keeps moving after launch without adding to your team. [Ongoing websit
 - Quarterly conversion rate optimization (CRO) audits.
 - Technical SEO monitoring of rankings, crawl errors, and technical health.
 - Bug fixes and maintenance, with a priority SLA available for mission-critical sites.
-- A dedicated pod and integration in your Slack, with no tickets required.
+- A project manager as your single point of contact, and integration in your Slack, with no tickets required.
 
 ## B2B teams on our work page
 
