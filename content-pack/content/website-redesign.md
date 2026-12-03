@@ -14,7 +14,7 @@ primaryKeyword: website redesign services
 secondaryKeywords: [website redesign agency, b2b website redesign, saas website redesign, website redesign company]
 targetCountry: US
 publishedAt: 2026-10-10
-updatedAt: 2026-11-17
+updatedAt: 2026-12-03
 reviewEvery: 90
 breadcrumb:
   - name: Home
@@ -213,7 +213,7 @@ Launch is the halfway point of a redesign. For the first weeks we watch rankings
 
 - **Post-launch support.** Fixes and adjustments while traffic settles. Support continues for 30 days after launch.
 - **Before-and-after report.** Search Console, analytics, form and CRM data, including lead quality, for every page that changed, compared with the baseline from the audit.
-- **Ongoing website support.** Weekly updates, quarterly CRO audits and technical SEO monitoring, with SLA-backed response times, through [ongoing website support](/ongoing-website-support).
+- **Ongoing website support.** Weekly updates, quarterly CRO audits and technical SEO monitoring, with a priority SLA for mission-critical sites, through [ongoing website support](/ongoing-website-support).
 - **Growth.** SEO, AEO and conversion optimization through [Growth](/growth), for teams that want ongoing optimization and more pipeline every quarter.
 
 ## B2B and SaaS website redesigns on our work page.
