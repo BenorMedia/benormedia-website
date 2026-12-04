@@ -261,7 +261,7 @@ export const DIAGRAMS: Record<string, DiagramEntry> = {
       ],
     },
   },
-  // "A team behind the site after launch": the support bullets (weekly updates, CRO audits, technical SEO monitoring, bug fixes, priority SLA, dedicated pod, Slack, no tickets).
+  // "A team behind the site after launch": the support bullets (weekly updates, CRO audits, technical SEO monitoring, bug fixes, priority SLA, project manager, Slack, no tickets).
   "b2b-saas-web-design:5": {
     framed: true,
     component: IlRings,
