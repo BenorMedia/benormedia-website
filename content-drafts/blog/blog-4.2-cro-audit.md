@@ -72,7 +72,7 @@ sources:
     url: https://www.benormedia.com/testimonials
     accessed: 2026-11-16
 volatile:
-  - "Vendor free plans: Clarity free, up to 100,000 recorded sessions per project per day; Contentsquare Free up to 200,000 sessions, 100 survey responses, and 5 user interviews a month, no new Hotjar accounts; PostHog free tier 1 million events, 5,000 recordings, 1,500 survey responses a month (sources: vendor pages, checked 2026-11-17)"
+  - "Vendor free plans: Clarity free, up to 100,000 recorded sessions per project per day; Contentsquare Free up to 200,000 sessions, 100 survey responses, and 5 user interviews a month, no new Hotjar accounts; PostHog free tier 1 million events, 5,000 recordings, 1,500 survey responses a month (sources: vendor pages, checked 2026-11-23)"
   - "Google's testing guidance: no cloaking, rel=canonical on variant URLs, 302 for redirect tests, don't run tests longer than needed (source: Minimize A/B testing impact, updated 2025-12-10)"
   - "GA4 funnel exploration: up to 10 steps, open and closed funnels (source: Funnel exploration, checked 2026-10-17)"
   - "GA4 key events: up to 30, not retroactive, up to 24 hours to appear (source: Key events, checked 2026-10-15)"
