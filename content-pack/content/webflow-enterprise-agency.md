@@ -14,7 +14,7 @@ primaryKeyword: webflow enterprise agency
 secondaryKeywords: [enterprise webflow agency, enterprise website design agency, enterprise web development agency]
 targetCountry: US
 publishedAt: 2026-10-07
-updatedAt: 2026-11-23
+updatedAt: 2026-12-10
 reviewEvery: 90
 breadcrumb:
   - name: Home
@@ -44,7 +44,7 @@ faq:
   - q: Can Webflow run a multi-language enterprise site?
     a: "Yes. Webflow's Localization runs several locales on one site, with locale-specific URLs and hreflang tags in the generated sitemap. Site plans add it as a paid add-on with up to 10 locales, the Team plan includes 2, and Enterprise sets a custom number, so count your locales before you pick a plan. On Enterprise, editors can also be limited to specific locales, so each regional team edits only its own content."
   - q: What response times do you offer after launch?
-    a: "Ongoing support includes SLA-backed response times, from a 48-hour standard response to 6-hour critical bug fixes, and a priority SLA is available for mission-critical sites. Confirm the exact times and the hours they cover in your contract."
+    a: "A priority SLA is available for mission-critical sites. Under it, we respond within minutes to anything you flag as urgent. The exact terms, including the hours it covers, go in your contract."
   - q: Is a Webflow Premium Partner the same as Webflow Enterprise?
     a: "No. Webflow Enterprise is Webflow's plan for larger organizations, and your site and Workspace run on it. An agency's partner status describes its relationship with Webflow and is a separate matter. BenorMedia is a Webflow Premium Partner."
   - q: Can you work through enterprise procurement and sign a master services agreement?
@@ -166,9 +166,9 @@ Enterprise sites connect to more systems, so each integration is wired in during
 
 ## A dedicated team and response times after launch
 
-[Ongoing website support](/ongoing-website-support) gives larger teams a dedicated pod, with a team lead, an integrated project manager, designers, and developers.
+With [ongoing website support](/ongoing-website-support), a project manager is your single point of contact, and the same designers and developers stay on your site month after month.
 
-- SLA-backed response times, from a 48-hour standard response to 6-hour critical bug fixes, with a priority SLA available for mission-critical sites.
+- A priority SLA for mission-critical sites, under which we respond within minutes to anything you flag as urgent.
 - Integration in your Slack, with no tickets required.
 - Monthly check-ins and quarterly reviews.
 - Full visibility into the work as it happens.
