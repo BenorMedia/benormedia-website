@@ -218,7 +218,7 @@ Some teams outgrow both. When the site starts behaving like an app, with logged-
 
 ## When should a B2B SaaS team choose Webflow, and when WordPress?
 
-Choose Webflow when marketing owns the website, wants to ship pages without a developer, and would rather not run hosting or plugin updates. Choose WordPress when you depend on specific plugins, need to self-host, or already employ WordPress developers. If the site works more like an application, look at a headless or custom build instead of either.
+Choose Webflow when marketing owns the website, wants to ship pages without a developer, and would rather not run hosting or plugin updates. Choose WordPress when you depend on specific plugins, need to self-host, or already employ WordPress developers. If the site works more like an application, look at a headless or custom build instead of either. If WordPress isn't the only option on your list, see how [other Webflow alternatives](/guides/webflow-alternatives) compare.
 
 Table: Which platform fits which team
 
