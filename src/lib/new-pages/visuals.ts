@@ -332,20 +332,20 @@ export const DIAGRAMS: Record<string, DiagramEntry> = {
       ],
     },
   },
-  // "A dedicated team and response times after launch": the pod (team lead, project manager, designers, developers); response times, Slack, reviews.
+  // "A dedicated team and response times after launch": the support team (same team, project manager, designers, developers); priority SLA, urgent fixes, check-ins, reviews.
   "webflow-enterprise-agency:5": {
     framed: true,
     component: IlRings,
     props: {
       outer: [
-        { icon: "person", label: "Team lead" },
+        { icon: "person", label: "Same team" },
         { icon: "reporting", label: "Project manager" },
         { icon: "graphics", label: "Designers" },
         { icon: "code", label: "Developers" },
       ],
       inner: [
-        { icon: "speed", label: "48-hour response" },
-        { icon: "techSeo", label: "6-hour critical fixes" },
+        { icon: "speed", label: "Priority SLA" },
+        { icon: "techSeo", label: "Urgent fixes" },
         { icon: "calendar", label: "Monthly check-ins" },
         { icon: "analytics", label: "Quarterly reviews" },
       ],
