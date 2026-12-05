@@ -11,7 +11,7 @@ title: "Webflow vs Custom Code: When to Leave Webflow | BenorMedia"
 description: "Should you move from Webflow to Next.js, Astro or a headless CMS? What you gain, what you give up, what the code export leaves out, and when to stay."
 h1: "Webflow vs custom code: when to move off Webflow, and when to stay"
 primaryKeyword: webflow vs custom code
-secondaryKeywords: [webflow export code, webflow code export, webflow to react, webflow vs react, webflow to nextjs, webflow alternatives, is webflow worth it, webflow headless cms, webflow cms api, headless cms migration]
+secondaryKeywords: [webflow export code, webflow code export, webflow to react, webflow vs react, webflow to nextjs, is webflow worth it, webflow headless cms, webflow cms api, headless cms migration]
 targetCountry: US
 author: "Sergio Gancedo, Managing Director, BenorMedia"
 publishedAt: 2026-10-12

@@ -31,7 +31,11 @@ Tier,Keyword,Country,Volume,KD,Traffic potential,CPC (USD),Intent,Cluster,Target
 2 Head terms,saas seo agency,US,3500,1,200,9,Hire,AEO/GEO & SEO,/growth,"Traffic potential is 200 against 3,500 searches: treat the volume as inflated"
 2 Head terms,ai seo services,US,4900,19,1800,,Hire,AEO/GEO & SEO,/aeo-agency,
 3 Citation assets,webflow vs wordpress,US,2500,4,2400,0.8,Compare,Webflow build,Comparison guide for B2B teams,AI Overview cites agency pages; a B2B-angled guide can be cited with few links
-3 Citation assets,webflow alternatives,US,900,3,100,,Compare,Webflow build,Comparison series,
+3 Citation assets,webflow alternatives,US,1200,2,300,,Compare,Webflow build,/guides/webflow-alternatives,"Ahrefs US, 2026-12-02"
+3 Citation assets,webflow alternative,US,300,0,150,,Compare,Webflow build,/guides/webflow-alternatives,"Ahrefs US, 2026-12-02"
+3 Citation assets,webflow competitors,US,200,3,300,,Compare,Webflow build,/guides/webflow-alternatives,"Ahrefs US, 2026-12-02"
+3 Citation assets,best webflow alternatives,US,200,,,,Compare,Webflow build,/guides/webflow-alternatives,"Ahrefs US, 2026-12-02"
+3 Citation assets,alternatives to webflow,US,150,1,0,,Compare,Webflow build,/guides/webflow-alternatives,"Ahrefs US, 2026-12-02"
 3 Citation assets,framer vs webflow,US,700,5,250,,Compare,Webflow build,Comparison series,
 3 Citation assets,webflow vs squarespace,US,500,3,200,,Compare,Webflow build,Comparison series,
 3 Citation assets,webflow vs wix,US,450,3,300,,Compare,Webflow build,Comparison series,
