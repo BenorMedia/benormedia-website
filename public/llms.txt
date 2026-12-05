@@ -24,6 +24,7 @@
 - [Webflow Enterprise: What to Check](https://www.benormedia.com/guides/webflow-enterprise): What makes a website project enterprise, what Webflow Enterprise includes as of October 2026, and how to vet an agency. Sourced from Webflow, Google, and W3C.
 - [Webflow vs Custom Code: When to Leave Webflow](https://www.benormedia.com/guides/webflow-vs-custom-code): Should you move from Webflow to Next.js, Astro or a headless CMS? What you gain, what you give up, what the code export leaves out, and when to stay.
 - [Webflow vs WordPress for B2B Marketing Sites](https://www.benormedia.com/guides/webflow-vs-wordpress): Webflow vs WordPress for B2B SaaS marketing sites: what each costs, who handles security, how marketers edit and approve pages, and when to pick which.
+- [Webflow Alternatives for B2B Marketing Sites](https://www.benormedia.com/guides/webflow-alternatives): Webflow alternatives for B2B SaaS marketing sites compared on price, CMS limits, editing, and code ownership, plus when staying on Webflow makes sense.
 - [Website Redesign Cost for B2B Sites in 2026](https://www.benormedia.com/guides/website-redesign-cost): What a website redesign costs in 2026: Clutch's pricing data, the cost drivers behind B2B quotes, costs after launch, and how to budget for a redesign.
 
 ## Blog
