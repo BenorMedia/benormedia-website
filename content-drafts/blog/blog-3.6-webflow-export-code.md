@@ -168,6 +168,6 @@ Run the exit in an order that never leaves you without a copy of something. The 
 
 ## Should you export at all, or take a middle path?
 
-Export makes sense when you have a developer or a team to own hosting, forms, search, and the CMS from now on. If nobody will own that work, keeping the Webflow website on Webflow hosting is usually cheaper.
+Export makes sense when you have a developer or a team to own hosting, forms, search, and the CMS from now on. If nobody will own that work, keeping the Webflow website on Webflow hosting is usually cheaper. If you're still choosing where to go, our [Webflow alternatives guide](/guides/webflow-alternatives) compares the main platforms.
 
 There are middle paths. You can keep Webflow as the CMS and build the front end elsewhere through the Data API, or add code components and keep Webflow hosting. Our guide on [Webflow vs custom code](/guides/webflow-vs-custom-code) covers when each option fits. If you are moving to a headless stack, our [headless CMS agency](/headless-cms-agency) page explains how we plan those builds, and [custom websites and migrations](/custom-websites-migrations) covers the migration work itself.

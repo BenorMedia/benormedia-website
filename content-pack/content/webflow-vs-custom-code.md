@@ -201,7 +201,7 @@ Table: Signals that point to staying on Webflow, adding code to it, or moving
 
 Two or more signals in the "Move" rows deserve a closer look. A single one usually has a middle path, covered further down.
 
-If WordPress is the other option on your list, read [Webflow vs WordPress](page:webflow-vs-wordpress) first.
+If WordPress is the other option on your list, read [Webflow vs WordPress](page:webflow-vs-wordpress) first. Custom code is one way out; our guide to [Webflow alternatives](/guides/webflow-alternatives) also covers Framer, HubSpot, and Webstudio.
 
 ## Why are teams moving off Webflow in 2026?
 
